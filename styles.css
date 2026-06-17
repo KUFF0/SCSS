@@ -1,0 +1,72 @@
+body {
+  background-image: url(./img/Background.jpg);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 10%;
+}
+
+li,
+a,
+button {
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo {
+  cursor: pointer;
+  height: 70px;
+  margin-right: auto;
+}
+
+.nav_link {
+  list-style: none;
+}
+
+.nav_link li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.nav_link li a {
+  transition: all 0.3s ease 0s;
+}
+
+.nav_link li a:hover {
+  text-decoration: underline;
+}
+
+button {
+  margin-left: 100px;
+  padding: 9px 25px;
+  background-color: #fff;
+  color: #000000;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+}
+
+button:hover {
+  text-decoration: underline;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+.text h1 {
+  font-size: 150px;
+  font-weight: 300;
+  line-height: 0.95;
+}
+.text p {
+  font-size: 40px;
+}/*# sourceMappingURL=styles.css.map */
